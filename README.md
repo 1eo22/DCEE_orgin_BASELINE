@@ -1,6 +1,6 @@
-# DCEE Autonomous Search Simulation
+# Dual Control for Exploitation and Exploration (DCEE) on Source-Seeking Task
 
-This project implements a DCEE-based autonomous gas source search simulation. It models a UAV searching for a gas source in a dynamic environment, including environment dynamics, sensor measurements, particle-filter inference, DCEE planning, and result visualization.
+This project implements Dual Control for Exploitation and Exploration (DCEE) for a source-seeking task. It models a UAV searching for a gas source in a dynamic environment, including environment dynamics, sensor measurements, particle-filter inference, DCEE planning, and result visualization.
 
 ## Project Structure
 
