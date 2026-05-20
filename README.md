@@ -1,58 +1,50 @@
 # DCEE Autonomous Search Simulation
 
-这是一个基于 DCEE 思路的动态气体源搜索仿真项目。项目模拟 UAV 在动态环境中进行气体源定位，包含环境建模、传感器读数、粒子滤波推理、DCEE 规划决策和结果可视化。
+This project implements a DCEE-based autonomous gas source search simulation. It models a UAV searching for a gas source in a dynamic environment, including environment dynamics, sensor measurements, particle-filter inference, DCEE planning, and result visualization.
 
-## 项目结构
+## Project Structure
 
 ```text
 .
-├── main.py                         # 仿真入口
-├── Environment/                    # 环境、UAV、传感器和羽流模型
-├── InferenceEngine/                # 粒子滤波、似然计算和重采样
-├── Planner/                        # DCEE 规划器、预测器和目标函数
-├── utils.py                        # 动态环境和搜索过程可视化
-├── utils2.py                       # RMSE 性能曲线绘制
-├── dcee_summary_stages.png         # 搜索过程阶段总结图
-├── dynamic_environment_timeline.png # 动态源点/风向变化曲线
-└── rmse_convergence.png            # RMSE 收敛曲线
+|-- main.py                          # Simulation entry point
+|-- Environment/                     # Environment, UAV, sensor, and plume model
+|-- InferenceEngine/                 # Particle filter, likelihood calculation, and resampling
+|-- Planner/                         # DCEE planner, predictor, and objective function
+|-- utils.py                         # Visualization for the dynamic environment and search process
+|-- utils2.py                        # RMSE performance plotting
+|-- dcee_summary_stages.png          # Multi-stage search summary figure
+|-- dynamic_environment_timeline.png # Dynamic source and wind timeline
+`-- rmse_convergence.png             # RMSE convergence curve
 ```
 
-## 环境要求
+## Requirements
 
-建议使用 Python 3.10 或更新版本。本项目当前在 Python 3.12 环境下可进行语法解析检查。
+Python 3.10 or later is recommended. The project has been checked with Python 3.12.
 
-安装依赖：
+Install the dependencies:
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-## 运行方式
+## Usage
 
-在项目根目录运行：
+Run the simulation from the project root:
 
 ```powershell
 python main.py
 ```
 
-程序会启动 DCEE 自主搜索仿真，并在运行结束后生成或更新以下结果图：
+The simulation runs the DCEE autonomous search process and generates or updates the following output figures:
 
 - `dcee_summary_stages.png`
 - `dynamic_environment_timeline.png`
 - `rmse_convergence.png`
 
-## 上传 GitHub 前建议
+## Output Examples
 
-建议提交源代码、配置文件、README 和当前三张结果图；不要提交 Python 缓存、IDE 配置和本地虚拟环境。根目录 `.gitignore` 已经配置了这些忽略规则。
+The repository includes the current result figures so the simulation behavior can be reviewed directly on GitHub.
 
-如果本机已安装 Git，可以执行：
+## Notes
 
-```powershell
-git init
-git branch -M main
-git add .
-git status
-git commit -m "Initial commit"
-git remote add origin https://github.com/你的用户名/你的仓库名.git
-git push -u origin main
-```
+The root `.gitignore` excludes Python bytecode caches, IDE settings, local virtual environments, build artifacts, and logs. Source code, configuration files, the README, and the current result figures are intended to be committed.
